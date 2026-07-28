@@ -1,0 +1,13 @@
+{
+  "name": "Multi-Asset Learning Portfolio",
+  "currency": "USD",
+  "portfolio_value": 1000000,
+  "weights": {
+    "SPY": 0.35,
+    "QQQ": 0.20,
+    "IWM": 0.10,
+    "TLT": 0.15,
+    "GLD": 0.10,
+    "EFA": 0.10
+  }
+}
