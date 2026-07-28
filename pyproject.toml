@@ -28,7 +28,7 @@ dev = [
   "matplotlib>=3.9,<4",
   "plotly>=6.0,<7",
   "pre-commit>=4.0,<5",
-  "pytest>=8.3,<9",
+  "pytest>=8.3,<10",
   "pytest-cov>=6.0,<7",
   "ruff>=0.9,<1",
 ]
