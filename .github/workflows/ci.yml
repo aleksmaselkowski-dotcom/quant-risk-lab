@@ -30,10 +30,12 @@ jobs:
           python-version: ${{ matrix.python-version }}
           cache: pip
       - name: Install project
-        run: python -m pip install -e ".[dev]"
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev,dashboard]"
       - name: Lint
-        run: ruff check .
+        run: python -m ruff check .
       - name: Check formatting
-        run: ruff format --check .
+        run: python -m ruff format --check .
       - name: Test
-        run: pytest --cov=quant_risk_lab --cov-report=term-missing
+        run: python -m pytest --cov=quant_risk_lab --cov-report=term-missing
